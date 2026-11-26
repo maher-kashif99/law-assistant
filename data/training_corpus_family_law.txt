@@ -1,0 +1,159 @@
+Section: 4
+Crime: Registration of Marriage
+Description: Every marriage solemnized under Muslim law shall be registered.
+Punishment: Fine up to Rs. 1000 and/or simple imprisonment up to 3 months
+Category: Muslim Family Laws Ordinance 1961
+Key Elements: marriage registration nikah nama union council
+
+
+Section: 6
+Crime: Polygamy
+Description: A man seeking to contract another marriage must obtain permission from Arbitration Council.
+Punishment: Imprisonment up to 1 year and/or fine up to Rs. 5000; existing wife may sue for immediate dissolution
+Category: Muslim Family Laws Ordinance 1961
+Key Elements: polygamy second marriage permission arbitration council
+
+
+Section: 7
+Crime: Talaq
+Description: Any man who wishes to divorce his wife shall pronounce talaq and submit written notice to Chairman.
+Punishment: Imprisonment up to 1 year and/or fine up to Rs. 5000
+Category: Muslim Family Laws Ordinance 1961
+Key Elements: talaq divorce notice chairman union council
+
+
+Section: 8
+Crime: Dissolution by Wife
+Description: Wife may seek dissolution via delegated right of divorce (talaq-e-tafwid) or through court.
+Punishment: Wife files suit in Family Court; court issues decree of dissolution
+Category: Muslim Family Laws Ordinance 1961
+Key Elements: khula dissolution divorce wife family court
+
+
+Section: 9
+Crime: Maintenance
+Description: Husband is obligated to maintain wife during marriage and iddat period.
+Punishment: Court may order maintenance; rate fixed by Arbitration Council
+Category: Muslim Family Laws Ordinance 1961
+Key Elements: maintenance nafaqa wife children husband obligation
+
+
+Section: 17
+Crime: Jurisdiction of Family Courts
+Description: Family Courts have exclusive jurisdiction over matrimonial disputes including dissolution dower maintenance and custody.
+Punishment: Case dismissed for lack of jurisdiction; penalty for forum shopping
+Category: West Pakistan Family Courts Act 1964
+Key Elements: family court jurisdiction matrimonial disputes dissolution custody
+
+
+Section: 25
+Crime: Custody of Children
+Description: Family Court may issue interim or final orders regarding custody of minor children.
+Punishment: Contempt of court; imprisonment and fine; recovery of child through court
+Category: West Pakistan Family Courts Act 1964
+Key Elements: custody children minor guardian family court welfare
+
+
+Section: 2
+Crime: Appointment of Guardian
+Description: District Court may appoint guardian of person or property of minor based on welfare of child.
+Punishment: Court may remove unauthorized guardian and appoint proper one
+Category: Guardians and Wards Act 1890
+Key Elements: guardian minor child welfare district court appointment
+
+
+Section: 5
+Crime: Grounds for Dissolution
+Description: A Muslim woman may obtain divorce on grounds including husband's whereabouts unknown for 4 years failure to maintain cruelty imprisonment or impotence.
+Punishment: Court decrees dissolution after verifying grounds; husband can convert case to khula
+Category: Dissolution of Muslim Marriages Act 1939
+Key Elements: dissolution grounds cruelty maintenance failure imprisonment wife
+
+
+Section: 10
+Crime: Dower (Mehr)
+Description: Wife is entitled to recover prompt or deferred dower as contracted in nikah nama.
+Punishment: Family Court orders payment of dower; attachment of property if not paid
+Category: Dissolution of Muslim Marriages Act 1939
+Key Elements: dower mehr recovery nikah nama wife entitlement
+
+
+Section: 3
+Crime: Prohibition of Child Marriage
+Description: Prohibits marriage of males under 18 and females under 16 years of age.
+Punishment: Imprisonment up to 1 month and/or fine up to Rs. 1000 for male party; guardian also liable
+Category: Child Marriage Restraint Act 1929
+Key Elements: child marriage underage minor marriage prohibition
+
+
+Section: 4
+Crime: Punishment for Male Adult
+Description: Any male adult above 18 who contracts a child marriage shall be punished.
+Punishment: Simple imprisonment up to 1 month and/or fine up to Rs. 1000
+Category: Child Marriage Restraint Act 1929
+Key Elements: child marriage adult male minor girl punishment
+
+
+Section: 7
+Crime: Injunction Against Child Marriage
+Description: Court may issue injunction prohibiting solemnization of imminent child marriage.
+Punishment: Contempt of court punishable with imprisonment and fine
+Category: Child Marriage Restraint Act 1929
+Key Elements: injunction child marriage prevention court order
+
+
+Section: 498-B
+Crime: Prohibition of Forced Marriage
+Description: Whoever coerces or deceives a woman into marriage shall be punished.
+Punishment: Imprisonment up to 7 years and fine
+Category: Pakistan Penal Code 1860
+Key Elements: forced marriage coercion consent woman victim
+
+
+Section: 498-C
+Crime: Marriage with Quran
+Description: Declaring a woman married to Quran or giving woman in marriage to Quran is illegal.
+Punishment: Imprisonment up to 3 years and fine up to Rs. 500000; non-compoundable
+Category: Pakistan Penal Code 1860
+Key Elements: marriage quran haq bakhshna woman property
+
+
+Section: 310-A
+Crime: Punishment for Giving Female in Marriage as Compensation
+Description: Giving any female in marriage as badal-e-sulh or vani or swara for settling dispute is prohibited.
+Punishment: Imprisonment of 3 to 10 years and fine
+Category: Pakistan Penal Code 1860
+Key Elements: vani swara badal sulh female marriage compensation honor
+
+
+Section: 4
+Crime: Restriction on Dowry Amount
+Description: Limits dowry and gifts given at time of marriage to a prescribed value.
+Punishment: Fine and social penalty; excess items may be confiscated or returned
+Category: Dowry and Bridal Gifts (Restriction) Act 1976
+Key Elements: dowry jahez bridal gifts restriction limit
+
+
+Section: 5
+Crime: List of Dowry Items
+Description: Prescribed list of dowry articles must be prepared signed and submitted at time of marriage.
+Punishment: Fine; complications in recovery of dowry later
+Category: Dowry and Bridal Gifts (Restriction) Act 1976
+Key Elements: dowry list articles jahez recovery evidence
+
+
+Section: 11
+Crime: Neglected Children
+Description: Defines and provides protection for children who are abandoned destitute or neglected.
+Punishment: Imprisonment up to 3 years and fine
+Category: Punjab Destitute and Neglected Children Act 2004
+Key Elements: child neglect abandonment protection welfare bureau
+
+
+Section: 25
+Crime: Removal of Guardian
+Description: Court may remove a guardian who misuses power or endangers the ward's welfare.
+Punishment: Guardian removed by court; new guardian appointed; compensation may be ordered
+Category: Guardian and Wards Act 1890
+Key Elements: guardian removal misuse abuse minor property court
+

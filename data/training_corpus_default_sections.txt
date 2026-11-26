@@ -1,0 +1,167 @@
+Section: 302
+Crime: Murder
+Description: Culpable homicide amounting to murder - whoever commits murder shall be punished with death or life imprisonment, and also liable to fine
+Punishment: Death or life imprisonment
+Category: Homicide
+Key Elements: Intention to cause death, knowledge that act is likely to cause death
+
+
+Section: 304
+Crime: Causing death by negligence
+Description: Causing death by act endangering life without intention - imprisonment up to 2 years or fine up to Rs. 1000 or both
+Punishment: Up to 2 years imprisonment or fine
+Category: Homicide
+Key Elements: Rashness or negligence, causing death as consequence
+
+
+Section: 307
+Crime: Attempt to murder
+Description: Whoever attempts to commit murder shall be punished with imprisonment up to life or fine, or both - may also receive additional punishment
+Punishment: Up to life imprisonment or fine
+Category: Attempt
+Key Elements: Intention to cause death or knowledge that act will likely cause death
+
+
+Section: 308
+Crime: Attempt to cause grievous hurt
+Description: Attempt to cause grievous hurt by act or threat
+Punishment: Up to 6 months imprisonment or fine up to Rs. 250
+Category: Attempt,Grievous Hurt
+Key Elements: Intention to cause hurt, recklessness
+
+
+Section: 309
+Crime: Attempt to commit culpable homicide
+Description: Attempt to commit act amounting to culpable homicide
+Punishment: Up to 3 years imprisonment or fine
+Category: Attempt,Homicide
+Key Elements: Intention or knowledge that act will cause death
+
+
+Section: 337
+Crime: Causing hurt by act endangering life
+Description: Act causing hurt by means which endanger life
+Punishment: Up to 6 months imprisonment or fine up to Rs. 250
+Category: Hurt,Endangerment
+Key Elements: Recklessness, risk to life
+
+
+Section: 338
+Crime: Causing grievous hurt by act endangering life
+Description: Causing grievous hurt by act endangering life
+Punishment: Up to 2 years imprisonment or fine up to Rs. 1000
+Category: Grievous Hurt,Endangerment
+Key Elements: Rashness, endangering life
+
+
+Section: 379
+Crime: Punishment for theft
+Description: Punishment for theft - removal of property with intent to permanently deprive owner
+Punishment: Up to 3 years imprisonment or fine up to Rs. 1000
+Category: Theft,Property Crime
+Key Elements: Dishonest intention, absence of consent
+
+
+Section: 380
+Crime: Theft in dwelling house etc
+Description: Theft by person in dwelling house when only one or more occupants present
+Punishment: Up to 7 years imprisonment or fine up to Rs. 1000
+Category: Theft,Property Crime
+Key Elements: Committed in occupied premises, intention to steal
+
+
+Section: 382
+Crime: Theft after preparation for hurt etc
+Description: Theft after preparation causing or attempting hurt
+Punishment: Up to life imprisonment or fine
+Category: Theft,Robbery
+Key Elements: Preparation for causing hurt, theft committed
+
+
+Section: 392
+Crime: Punishment for dacoity
+Description: Dacoity - five or more persons commit or attempt robbery or criminal intimidation
+Punishment: Life imprisonment or 10 years imprisonment and fine
+Category: Dacoity,Organized Crime
+Key Elements: Five or more persons, robbery or intimidation
+
+
+Section: 394
+Crime: Dacoity when armed with deadly weapon
+Description: Dacoity when any of the five or more persons is armed with deadly weapon
+Punishment: Life imprisonment
+Category: Dacoity,Armed Crime
+Key Elements: Armed dacoity, deadly weapons
+
+
+Section: 498B
+Crime: Cruelty to woman by husband or relations
+Description: Husband or relations causing physical or mental cruelty
+Punishment: Up to 3 years imprisonment and fine up to Rs. 1000
+Category: Domestic Violence,Cruelty
+Key Elements: Intentional conduct, mental/physical cruelty
+
+
+Section: 109
+Crime: Punishment for abetting offence
+Description: Abetment of an offence - helping in commission of crime
+Punishment: Same as the offence abetted
+Category: General,Accomplice
+Key Elements: Knowledge, instigation, or aiding
+
+
+Section: 120B
+Crime: Punishment of criminal conspiracy
+Description: Conspiracy to commit an offence - agreement between two or more persons
+Punishment: Depends on object of conspiracy
+Category: Conspiracy,General
+Key Elements: Agreement between two or more persons to commit crime
+
+
+Section: 427
+Crime: Mischief
+Description: Act of mischief - intentional damage to property
+Punishment: Up to 3 months imprisonment or fine up to Rs. 250
+Category: Property Crime,Mischief
+Key Elements: Intentional nature, damage to property
+
+
+Section: 441
+Crime: Criminal intimidation
+Description: Threatening any person with injury to his person or property
+Punishment: Up to 2 years imprisonment or fine up to Rs. 500
+Category: Violence,Intimidation
+Key Elements: Threat, intention to cause fear
+
+
+Section: 447
+Crime: Criminal trespass
+Description: Wrongful entry into property with intent
+Punishment: Up to 3 months imprisonment or fine up to Rs. 250
+Category: Property,Trespass
+Key Elements: Entry without permission, guilty mind
+
+
+Section: 504
+Crime: Breach of peace
+Description: Conduct provoking breaches of peace
+Punishment: Up to 3 months imprisonment or fine up to Rs. 250
+Category: Public Order,Violence
+Key Elements: Intended provocation, likely to cause breach of peace
+
+
+Section: 506
+Crime: Criminal intimidation by anonymous communication
+Description: Threat by letter or writing or electronic communication
+Punishment: Up to 2 years imprisonment or fine
+Category: Intimidation,Cybercrime
+Key Elements: Anonymous threat, electronic medium
+
+
+Section: 511
+Crime: Punishment for attempting to commit offences
+Description: Attempt to commit an offence not already specifically punished
+Punishment: Depends on offence attempted
+Category: Attempt,General
+Key Elements: Intent to commit offence, steps toward commission
+

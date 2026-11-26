@@ -1,0 +1,119 @@
+Description: Transfer of property means an act by which a living person conveys property to one or more other living persons.
+Punishment: Civil liability; transfer may be declared void by court
+
+
+Description: Only property that is transferable by law may be transferred between parties.
+Punishment: Transfer declared null and void; civil action may follow
+
+
+Description: Sale of immovable property above Rs. 100 must be registered through a registered instrument.
+Punishment: Sale unenforceable in court; loss of property right
+
+
+Description: Mortgage is the transfer of interest in specific immovable property as security for repayment of loan.
+Punishment: Fraud charges; mortgage may be voided; criminal prosecution possible
+
+
+Description: Lease is a transfer of right to enjoy property for a specified time in consideration of price or rent.
+Punishment: Civil suit for eviction or rent recovery; damages may be awarded
+
+
+Description: Mutual transfer of ownership of two properties between parties.
+Punishment: Civil liability; exchange may be voided; compensation ordered
+
+
+Description: Transfer of property without consideration made voluntarily by donor to donee.
+Punishment: Gift deed may be set aside by court; donor restored to ownership
+
+
+Description: Transfers made in contemplation of death are governed by personal law where applicable.
+Punishment: Court may enquire into validity; heirs may challenge gift
+
+
+Description: During a pending suit property involved cannot be transferred to defeat the suit.
+Punishment: Transfer declared void; transferee gets no title; contempt possible
+
+
+Description: Transfer by person who appears to be owner with real owner's consent is valid against real owner.
+Punishment: Real owner estopped from challenging; buyer protected if in good faith
+
+
+Description: Every document relating to property transaction must bear proper stamp duty.
+Punishment: Document inadmissible in court; fine up to 10 times deficient duty; criminal prosecution
+
+
+Description: Compulsory registration is required for instruments related to immovable property above Rs. 100.
+Punishment: Document unenforceable; not admissible in evidence; property rights may be lost
+
+
+Description: Registered document operates from time of execution not from time of registration.
+Punishment: Criminal liability for fraud; document may be challenged and voided
+
+
+Description: Document required to be registered but not registered cannot be used as evidence of transfer.
+Punishment: Court rejects document; claim fails; adverse possession claim may also fail
+
+
+Description: Court may order specific performance of a contract for transfer of property.
+Punishment: Court orders specific performance; or awards damages equivalent to property value
+
+
+Description: Court may issue mandatory injunction to compel party to restore property or situation
+Punishment: Court issues mandatory injunction to restore original state; demolition orders possible
+
+
+Description: Court may declare rights in property even when no consequential relief is sought.
+Punishment: Court declares who holds valid title; other party must respect decree
+
+
+Description: Maintains official record of all interests in land including ownership and tenancy.
+Punishment: Criminal prosecution; fraudulent entry reversed; compensation to aggrieved party
+
+
+Description: Transfer of ownership must be recorded through mutation process in revenue records.
+Punishment: Mutation reversed; fraud FIR under PPC; compensation awarded
+
+
+Description: Revenue officer may order ejectment of person illegally occupying government or private land.
+Punishment: Eviction order by Revenue Officer; criminal trespass charges; fine
+
+
+Description: All tenancy agreements must be registered with the Rent Controller.
+Punishment: Landlord loses some legal protections; tenant may dispute rent without registered agreement
+
+
+Description: Landlord may seek eviction only on grounds specified by law including non-payment of rent or personal need.
+Punishment: Landlord liable for criminal trespass; damages awarded to tenant
+
+
+Description: Rent may not be increased arbitrarily; increase only on grounds specified by law.
+Punishment: Rent Controller reverses excessive increase; landlord fined
+
+
+Description: Tenant remaining after lawful eviction order is an unauthorized occupant.
+Punishment: Fine up to Rs. 5000 per day of continued occupation; additional court contempt
+
+
+Description: Purchasing or holding property in another's name for one's own benefit is prohibited.
+Punishment: Imprisonment up to 7 years and fine up to 25 percent of property value; property confiscated
+
+
+Description: Authority may confiscate property found to be held as benami after inquiry.
+Punishment: Property confiscated by government; imprisonment up to 7 years
+
+
+Description: Government may acquire private land for public purpose with payment of compensation.
+Punishment: Civil court suit for enhanced compensation; appeal to District Judge
+
+
+Description: Compensation to be paid at market value of land at date of notification.
+Punishment: Civil court awards enhanced compensation plus solatium of 25 percent plus interest
+
+
+Description: Defines ownership rights of individual apartment units within multi-story buildings.
+Punishment: Civil suit before civil court; injunction to prevent violation of ownership rights
+
+
+Description: Common areas of apartment building are jointly owned by all apartment owners.
+Punishment: Civil injunction; restoration order; fine by management
+
